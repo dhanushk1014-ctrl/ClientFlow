@@ -1,0 +1,15 @@
+{
+  "name": "clientflow",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ClientFlow - Client & Project Management SaaS (monorepo helper scripts)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install && npx --prefix frontend playwright install chromium",
+    "test": "npm run test:api && npm run test:e2e && npm run test:summary",
+    "test:api": "npm --prefix backend run test:api",
+    "test:e2e": "npm --prefix frontend run test:e2e",
+    "test:e2e:ui": "npm --prefix frontend run test:e2e:ui",
+    "test:report": "npm --prefix frontend run test:report",
+    "test:summary": "node scripts/test-summary.js"
+  }
+}

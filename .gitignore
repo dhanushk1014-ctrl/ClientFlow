@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.log
+.DS_Store
+.vscode/
+coverage/
+
+# automated tests
+!.env.test.example
+backend/tests/reports/
+frontend/test-results/
+frontend/playwright-report/
+frontend/tests/.auth/
